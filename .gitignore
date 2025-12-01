@@ -1,0 +1,5 @@
+ui/tasks/node_modules
+api/tasks-api/bin
+api/tasks-api/obj
+api/tasks-api/.vs
+node_modules
